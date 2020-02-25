@@ -49,6 +49,7 @@
 | `appreciation`          | float    | not null                       |
 | `neighborhood_rating`   | integer  | not null                       |
 | `average_school_rating` | integer  | not null                       |
+| `occupancy` | string  | not null                       |
 | `house_id`              | integer  | not null, indexed, foreign key |
 * `house_miscs` belongs to `house` 
 
