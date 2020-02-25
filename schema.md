@@ -14,7 +14,7 @@
 | `created_at`      | datetime | not null                 |
 | `updated_at`      | datetime | not null                 |
 * index on `email, session_token, unique: true`
-* `users` has_many `houses` in `cart`
+* `users` has many `carts, saved_houses`
 
 # **`houses`**
 
