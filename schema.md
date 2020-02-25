@@ -14,4 +14,4 @@
 | `password_digest` | string   | not null              |
 | `session_token`   | string   | not null              |
 * index on `email, session_token, unique: true`
-* `users` has_many `reviews, marks`
+* `users` has_many `houses`
