@@ -57,11 +57,11 @@
 
 | column_name | datatype | details                        |
 |-------------|----------|--------------------------------|
-| id          | integer  | not null, primary key          |
-| house_id    | integer  | not null, indexed, foreign key |
-| user_id     | integer  | not null, indexed, foreign key |
-| created_at  | datetime | not null                       |
-| updated_at  | datetime | not null                       |
+| `id`          | integer  | not null, primary key          |
+| `house_id`    | integer  | not null, indexed, foreign key |
+| `user_id`     | integer  | not null, indexed, foreign key |
+| `created_at`  | datetime | not null                       |
+| `updated_at`  | datetime | not null                       |
 
 * `carts` belongs to `users`
 * `carts` has many `houses`
@@ -72,11 +72,11 @@
 
 | column_name | datatype | details                        |
 |-------------|----------|--------------------------------|
-| id          | integer  | not null, primary key          |
-| house_id    | integer  | not null, indexed, foreign key |
-| user_id     | integer  | not null, indexed, foreign key |
-| created_at  | datetime | not null                       |
-| updated_at  | datetime | not null                       |
+| `id`          | integer  | not null, primary key          |
+| `house_id `   | integer  | not null, indexed, foreign key |
+| `user_id`     | integer  | not null, indexed, foreign key |
+| `created_at`  | datetime | not null                       |
+| `updated_at`  | datetime | not null                       |
 
 * `saved_houses` belongs to `users`
 * `saved_houses` has many `houses`
