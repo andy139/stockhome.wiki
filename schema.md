@@ -7,8 +7,8 @@
 | `lname`           | string   | not null                 |
 | `email`           | string   | not null, indexed, unique|
 | `zipcode`         | integer  | not null                 |
-| `account_type`    | string   | optional                 |
-| `phone_number`    | integer  | optional                 |
+| `account_type`    | string   | not null                 |
+| `phone_number`    | integer  | not null                 |
 | `password_digest` | string   | not null                 |
 | `session_token`   | string   | not null, indexed, unique|
 | `created_at`      | datetime | not null                 |
