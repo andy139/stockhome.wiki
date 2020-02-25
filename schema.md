@@ -13,18 +13,70 @@
 | `session_token`   | string   | not null, indexed, unique|
 | `created_at`      | datetime | not null                 |
 | `updated_at`      | datetime | not null                 |
-
 * index on `email, session_token, unique: true`
 * `users` has_many `houses` in `cart`
 
-
 # **`houses`**
-| column_name   | datatype | detail                |
-|---------------|----------|-----------------------|
-| `id`          | integer  | not null, primary key |
-| `name`        | string   | not null, index       |
-| `address`     | string   | not null, unique      |
-| `city`        | string   | not null, index       |
-| `state`       | string   | not null              |
-| `zipcode`     | integer  | not null              |
 
+| column_name        | datatype | detail                |
+|--------------------|----------|-----------------------|
+| `id`               | integer  | not null, primary key |
+| `address`          | string   | not null, unique      |
+| `latitude`         | float    | not null              |
+| `longitude`        | float    | not null              |
+| `city`             | string   | not null              |
+| `state`            | string   | not null, indexed     |
+| `zipcode`          | integer  | not null              |
+| `bedrooms`         | integer  | not null, indexed     |
+| `open_house_price` | integer  | not null, indexed     |
+| `year_built`       | integer  | not null              |
+| `sqft`             | integer  | not null              |
+| `minimal_repairs`  | boolean  | not null              |
+| `open_house`       | boolean  | not null              |
+| `created_at`       | datetime | not null              |
+| `updated_at`       | datetime | not null              |
+* index on `state, bedrooms, open_house_price`
+
+# **`house_miscs`**
+
+| column_name             | datatype | detail                         |
+|-------------------------|----------|--------------------------------|
+| `id`                    | integer  | not null, primary key          |
+| `annualized_return`     | float    | not null                       |
+| `cap_rate`              | float    | not null                       |
+| `gross_yield`           | float    | not null                       |
+| `cash_flow`             | integer  | not null                       |
+| `appreciation`          | float    | not null                       |
+| `neighborhood_rating`   | integer  | not null                       |
+| `average_school_rating` | integer  | not null                       |
+| `house_id`              | integer  | not null, indexed, foreign key |
+* `house_miscs` belongs to `house` 
+
+
+# **`carts`**
+
+| column_name | datatype | details                        |
+|-------------|----------|--------------------------------|
+| id          | integer  | not null, primary key          |
+| house_id    | integer  | not null, indexed, foreign key |
+| user_id     | integer  | not null, indexed, foreign key |
+| created_at  | datetime | not null                       |
+| updated_at  | datetime | not null                       |
+
+* `carts` belongs to `users`
+* `carts` has many `houses`
+
+
+
+# **`saved_houses`**
+
+| column_name | datatype | details                        |
+|-------------|----------|--------------------------------|
+| id          | integer  | not null, primary key          |
+| house_id    | integer  | not null, indexed, foreign key |
+| user_id     | integer  | not null, indexed, foreign key |
+| created_at  | datetime | not null                       |
+| updated_at  | datetime | not null                       |
+
+* `saved_houses` belongs to `users`
+* `saved_houses` has many `houses`
