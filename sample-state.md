@@ -54,5 +54,4 @@
       search: ["No results found"],
     },
 
-    session: { currentUserId: 11 }
-  }
+    session: { currentUserId: 11 }}
