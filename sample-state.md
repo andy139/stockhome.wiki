@@ -56,9 +56,6 @@
     },
 
     session: { 
-        
         currentUserId: 11 
-    
-    
     }
 }
