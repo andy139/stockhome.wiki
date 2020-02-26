@@ -1,14 +1,15 @@
 # Sample State
 ```js
 {
+    
     entities: {
         users: {
             11: {
-            id: 11,
-            fname: "Andy",
-            email: "investrboi@gmail.com",
-            savedHomes: [1, 3], 
-            cart: [3, 4]     
+                id: 11,
+                fname: "Andy",
+                email: "investrboi@gmail.com",
+                savedHomes: [1, 3], 
+                cart: [3, 4]     
             }
         },
         houses: {
