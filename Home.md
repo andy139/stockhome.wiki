@@ -1,1 +1,1 @@
-Welcome to the houser wiki!
+Welcome to the StockHome wiki!
