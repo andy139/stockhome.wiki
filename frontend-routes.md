@@ -24,7 +24,7 @@ The following routes, defined in `App`, will render components between `NavBar` 
   * `PropertyMapComponent`
   * `FinancialsComponent`
   * `AnalysisComponent`
-* `/portfolios
+* `/portfolios`
   * `PortfolioIndex`
   * `PortfolioMapComponent`
   * `PortfolioIndexItem`
