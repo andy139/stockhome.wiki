@@ -46,10 +46,10 @@
 | `created_at`       | datetime | not null              |
 | `updated_at`       | datetime | not null              |
 
-* `house_miscs` belongs to `house` 
+
 * index on `state, bedrooms, open_house_price`
 
-# **`equestrian`**
+# **`equestrians`**
 
 | column_name        | datatype | detail                |
 |--------------------|----------|-----------------------|
@@ -63,9 +63,9 @@
 | `bedrooms`         | integer  | not null, indexed     |
 | `total_price` | integer  | not null, indexed     |
 | `rent`             | integer  | not null              |
-| `amt_of_horses`    | integer  | not null              |
+| `amt_of_horses`    | integer  | not null, indexed     |
 | `year_built`       | integer  | not null              |
-| `acres`             | integer  | not null              |
+| `acres`             | integer  | not null, indexed    |
 | `net_income`             | integer  | not null              |
 | `monthly_total`             | integer  | not null              |
 | `monthly_avg`             | integer  | not null              |
@@ -81,6 +81,7 @@
 | `created_at`       | datetime | not null              |
 | `updated_at`       | datetime | not null              |
 
+* index on `state, bedrooms, total_price, acres, amt_of_hourses`
 
 # **`carts`**
 
@@ -88,22 +89,27 @@
 |-------------|----------|--------------------------------|
 | `id`          | integer  | not null, primary key          |
 | `house_id`    | integer  | not null, indexed, foreign key |
+| `equestrian_id`    | integer  | not null, indexed, foreign key |
 | `user_id`     | integer  | not null, indexed, foreign key |
 | `created_at`  | datetime | not null                       |
 | `updated_at`  | datetime | not null                       |
+
 * `carts` belongs to `users`
 * `carts` has many `houses`
+* `carts` has many `equestrians`
 
 
-# **`saved_houses`**
+# **`saved`**
 
 | column_name | datatype | details                        |
 |-------------|----------|--------------------------------|
 | `id`          | integer  | not null, primary key          |
 | `house_id `   | integer  | not null, indexed, foreign key |
+| `equestrian_id `   | integer  | not null, indexed, foreign key |
 | `user_id`     | integer  | not null, indexed, foreign key |
 | `created_at`  | datetime | not null                       |
 | `updated_at`  | datetime | not null                       |
 
-* `saved_houses` belongs to `users`
-* `saved_houses` has many `houses`
+* `saved` belongs to `users`
+* `saved` has many `houses`
+* `saved` has many `equestrians`
