@@ -22,6 +22,6 @@ StockHome, a RoofStock clone, is an online marketplace thats allows users to fin
 
 ### 6. Map  / Misc Features( 1 day )
 * Property and Equestrian map shows properties' location
-* Logged in users can bid on a house
+* Logged in users can bid on a property or equestrian
 
 ### 7. A Production README ( 1 day )
