@@ -17,7 +17,7 @@ StockHome, a RoofStock clone, is an online marketplace thats allows users to fin
 ### 4. Search/Filter ( 2 Days )
 * Users can filter search results based on categories and financial data
 
-### 5. Cart
+### 5. Cart ( 2 Days )
 * Logged in users can checkout properties from their cart
 
 ### 6. Map  / Misc Features( 1 day )
