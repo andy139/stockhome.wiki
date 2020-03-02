@@ -30,11 +30,11 @@
 | `zipcode`          | integer  | not null              |
 | `bedrooms`         | integer  | not null, indexed     |
 | `open_house_price` | integer  | not null, indexed     |
+| `rent`             | integer  | not null              |
 | `year_built`       | integer  | not null              |
 | `sqft`             | integer  | not null              |
 | `minimal_repairs`  | boolean  | not null              |
 | `open_house`       | boolean  | not null              |
-| `id`                    | integer  | not null, primary key          |
 | `annualized_return`     | float    | not null                       |
 | `cap_rate`              | float    | not null                       |
 | `gross_yield`           | float    | not null                       |
@@ -48,6 +48,38 @@
 
 * `house_miscs` belongs to `house` 
 * index on `state, bedrooms, open_house_price`
+
+# **`equestrian`**
+
+| column_name        | datatype | detail                |
+|--------------------|----------|-----------------------|
+| `id`               | integer  | not null, primary key |
+| `address`          | string   | not null, unique      |
+| `latitude`         | float    | not null              |
+| `longitude`        | float    | not null              |
+| `city`             | string   | not null              |
+| `state`            | string   | not null, indexed     |
+| `zipcode`          | integer  | not null              |
+| `bedrooms`         | integer  | not null, indexed     |
+| `total_price` | integer  | not null, indexed     |
+| `rent`             | integer  | not null              |
+| `amt_of_horses`    | integer  | not null              |
+| `year_built`       | integer  | not null              |
+| `acres`             | integer  | not null              |
+| `net_income`             | integer  | not null              |
+| `monthly_total`             | integer  | not null              |
+| `monthly_avg`             | integer  | not null              |
+| `levered_irr`             | float  | not null              |
+| `annualized_return`     | float    | not null                       |
+| `cap_rate`              | float    | not null                       |
+| `gross_yield`           | float    | not null                       |
+| `cash_flow`             | integer  | not null                       |
+| `appreciation`          | float    | not null                       |
+| `neighborhood_rating`   | integer  | not null                       |
+| `average_school_rating` | integer  | not null                       |
+| `occupancy`             | string  | optional                    |
+| `created_at`       | datetime | not null              |
+| `updated_at`       | datetime | not null              |
 
 
 # **`carts`**
