@@ -34,14 +34,6 @@
 | `sqft`             | integer  | not null              |
 | `minimal_repairs`  | boolean  | not null              |
 | `open_house`       | boolean  | not null              |
-| `created_at`       | datetime | not null              |
-| `updated_at`       | datetime | not null              |
-* index on `state, bedrooms, open_house_price`
-
-# **`house_miscs`**
-
-| column_name             | datatype | detail                         |
-|-------------------------|----------|--------------------------------|
 | `id`                    | integer  | not null, primary key          |
 | `annualized_return`     | float    | not null                       |
 | `cap_rate`              | float    | not null                       |
@@ -51,8 +43,11 @@
 | `neighborhood_rating`   | integer  | not null                       |
 | `average_school_rating` | integer  | not null                       |
 | `occupancy`             | string  | optional                    |
-| `house_id`              | integer  | not null, indexed, foreign key |
+| `created_at`       | datetime | not null              |
+| `updated_at`       | datetime | not null              |
+
 * `house_miscs` belongs to `house` 
+* index on `state, bedrooms, open_house_price`
 
 
 # **`carts`**
@@ -64,10 +59,8 @@
 | `user_id`     | integer  | not null, indexed, foreign key |
 | `created_at`  | datetime | not null                       |
 | `updated_at`  | datetime | not null                       |
-
 * `carts` belongs to `users`
 * `carts` has many `houses`
-
 
 
 # **`saved_houses`**
