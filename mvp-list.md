@@ -9,7 +9,7 @@ StockHome, a RoofStock clone, is an online marketplace thats allows users to fin
 * Users can use a demo login to try the site
 * Users can't use certain features without logging in (saving homes and adding homes to cart)
 
-### 3. Property and Equestrian List Page ( 2 Days )
+### 3. Property Page ( 2 Days )
 * Users can view details about selected property or equestrian
 * Users can use the Google map to view the location of equestrians
 * Users that are logged in can save properties and add properties to cart
