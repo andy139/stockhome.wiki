@@ -24,13 +24,13 @@ The following routes, defined in `App`, will render components between `NavBar` 
   * `PropertyMapComponent`
   * `FinancialsComponent`
   * `AnalysisComponent`
-* `/portfolios`
-  * `PortfolioIndex`
-  * `PortfolioMapComponent`
-  * `PortfolioIndexItem`
-* `/portfolios/:portfolioId`
-  * `PortfolioShowComponent`
-  * `PortfolioMapComponent`
+* `/equestrian`
+  * `EquestrianIndex`
+  * `EquestrianMapComponent`
+  * `EquestrianIndexItem`
+* `/equestrian/:equestrianId`
+  * `EquestrianShowComponent`
+  * `EquestrianMapComponent`
   * `FinancialsComponent`
   * `AnalysisComponent`
 * `/seller-services`
