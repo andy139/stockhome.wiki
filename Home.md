@@ -2,7 +2,7 @@ Welcome to the Stockhome wiki!
 
 # Stockhome Design Documents
 
-[Stockhome Live] (https://google.com "StockHome Homepage")
+[Stockhome Live](https://google.com "StockHome Homepage")
 
 * [MVP List](https://github.com/andy139/stockhome/wiki/MVP-List "stockhome Homepage")
 * [Schema](https://github.com/andy139/stockhome/wiki/Schema "stockhome Homepage")
