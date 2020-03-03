@@ -13,7 +13,7 @@
 | `session_token`   | string   | not null, indexed, unique|
 | `created_at`      | datetime | not null                 |
 | `updated_at`      | datetime | not null                 |
-* index on `email, session_token, unique: true`
+* index on `email, session_token`
 
 # **`properties`**
 
@@ -60,6 +60,8 @@
 | `updated_at`  | datetime | not null                       |
 
 * index on `house_id, user_id`
+* `user_id` references users
+* `house_id` references properties
 
 # **`saved`**
 
@@ -72,3 +74,5 @@
 | `updated_at`  | datetime | not null                       |
 
 * index on `house_id, user_id`
+* `user_id` references users
+* `house_id` references properties
