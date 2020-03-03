@@ -15,6 +15,6 @@
 * `PATCH /api/properties/:id` - updates a property
 * `DELETE /api/businesses/:id` - deletes a property
 ### `portfolios`
-* `GET /api/portfolios` - returns portfolio based on search params
-* `GET /api/portfolios/:id` - returns portfolio
+* `GET /api/equestrians` - returns portfolio based on search params
+* `GET /api/equestrians/:id` - returns portfolio
 
