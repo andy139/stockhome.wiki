@@ -6,7 +6,7 @@
 | `fname`           | string   | not null                 |
 | `lname`           | string   | not null                 |
 | `email`           | string   | not null, indexed, unique|
-| `zipcode`         | integer  | optional              |
+| `zipcode`         | integer  | optional                |
 | `account_type`    | string   | optional                |
 | `phone_number`    | integer  | optional                |
 | `password_digest` | string   | not null                 |
@@ -14,7 +14,6 @@
 | `created_at`      | datetime | not null                 |
 | `updated_at`      | datetime | not null                 |
 * index on `email, session_token, unique: true`
-
 
 # **`houses`**
 
@@ -24,6 +23,7 @@
 | `address`          | string   | not null, unique      |
 | `latitude`         | float    | not null              |
 | `longitude`        | float    | not null              |
+| `property_type`    | string   | not null              |
 | `city`             | string   | not null              |
 | `state`            | string   | not null, indexed     |
 | `zipcode`          | integer  | not null              |
@@ -34,53 +34,20 @@
 | `sqft`             | integer  | not null              |
 | `minimal_repairs`  | boolean  | not null              |
 | `open_house`       | boolean  | not null              |
-| `annualized_return`     | float    | not null                       |
-| `cap_rate`              | float    | not null                       |
-| `gross_yield`           | float    | not null                       |
-| `cash_flow`             | integer  | not null                       |
-| `appreciation`          | float    | not null                       |
-| `neighborhood_rating`   | integer  | not null                       |
-| `average_school_rating` | integer  | not null                       |
-| `occupancy`             | string  | optional                    |
-| `created_at`       | datetime | not null              |
-| `updated_at`       | datetime | not null              |
-
-
-* index on `state, bedrooms, open_house_price`
-
-# **`equestrians`**
-
-| column_name        | datatype | detail                |
-|--------------------|----------|-----------------------|
-| `id`               | integer  | not null, primary key |
-| `address`          | string   | not null, unique      |
-| `latitude`         | float    | not null              |
-| `longitude`        | float    | not null              |
-| `city`             | string   | not null              |
-| `state`            | string   | not null, indexed     |
-| `zipcode`          | integer  | not null              |
-| `bedrooms`         | integer  | not null, indexed     |
-| `total_price` | integer  | not null, indexed     |
-| `rent`             | integer  | not null              |
-| `amt_of_horses`    | integer  | not null, indexed     |
-| `year_built`       | integer  | not null              |
+| `annualized_return`     | float    | not null         |
+| `cap_rate`              | float    | not null         |
+| `gross_yield`           | float    | not null         |
+| `cash_flow`             | integer  | not null         |
+| `appreciation`          | float    | not null         |
+| `neighborhood_rating`   | integer  | not null         |
+| `average_school_rating` | integer  | not null         |
 | `acres`             | integer  | not null, indexed    |
-| `net_income`             | integer  | not null              |
-| `monthly_total`             | integer  | not null              |
-| `monthly_avg`             | integer  | not null              |
-| `levered_irr`             | float  | not null              |
-| `annualized_return`     | float    | not null                       |
-| `cap_rate`              | float    | not null                       |
-| `gross_yield`           | float    | not null                       |
-| `cash_flow`             | integer  | not null                       |
-| `appreciation`          | float    | not null                       |
-| `neighborhood_rating`   | integer  | not null                       |
-| `average_school_rating` | integer  | not null                       |
-| `occupancy`             | string  | optional                    |
+| `amt_of_horses`             | integer  | not null, indexed     |
+| `occupancy`             | string  | optional          |
 | `created_at`       | datetime | not null              |
 | `updated_at`       | datetime | not null              |
 
-* index on `state, bedrooms, total_price, acres, amt_of_hourses`
+* index on `state, bedrooms, open_house_price, amt_of_hourses`
 
 # **`carts`**
 
@@ -88,15 +55,11 @@
 |-------------|----------|--------------------------------|
 | `id`          | integer  | not null, primary key          |
 | `house_id`    | integer  | not null, indexed, foreign key |
-| `equestrian_id`    | integer  | not null, indexed, foreign key |
 | `user_id`     | integer  | not null, indexed, foreign key |
 | `created_at`  | datetime | not null                       |
 | `updated_at`  | datetime | not null                       |
 
-* `carts` belongs to `users`
-* `carts` has many `houses`
-* `carts` has many `equestrians`
-
+* index on `house_id, user_id`
 
 # **`saved`**
 
@@ -104,11 +67,8 @@
 |-------------|----------|--------------------------------|
 | `id`          | integer  | not null, primary key          |
 | `house_id `   | integer  | not null, indexed, foreign key |
-| `equestrian_id `   | integer  | not null, indexed, foreign key |
 | `user_id`     | integer  | not null, indexed, foreign key |
 | `created_at`  | datetime | not null                       |
 | `updated_at`  | datetime | not null                       |
 
-* `saved` belongs to `users`
-* `saved` has many `houses`
-* `saved` has many `equestrians`
+* index on `house_id, user_id`
