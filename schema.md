@@ -15,7 +15,7 @@
 | `updated_at`      | datetime | not null                 |
 * index on `email, session_token, unique: true`
 
-# **`houses`**
+# **`properties`**
 
 | column_name        | datatype | detail                |
 |--------------------|----------|-----------------------|
