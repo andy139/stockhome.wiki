@@ -13,7 +13,7 @@
 * `GET /api/properties/:id` - returns property
 * `POST /api/properties` - creates a property
 * `PATCH /api/properties/:id` - updates a property
-* `DELETE /api/businesses/:id` - deletes a property
+* `DELETE /api/properties/:id` - deletes a property
 ### `equestrians`
 * `GET /api/equestrians` - returns portfolio based on search params
 * `GET /api/equestrians/:id` - returns portfolio
